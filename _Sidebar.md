@@ -20,7 +20,7 @@
 </details>
 
 # 🚦 Ground Rule
-- [📁 Folder Structure]
-- [🌳 Branch Strategy]
+- [📁 Folder Structure](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/Folder-Structure)
+- [🌳 Branch Strategy](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/Branch-Strategy)
 - [🖥️  Coding Convention](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/Code-Convention)
 - [💌 Commit Convention](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/Commit-Convention)
