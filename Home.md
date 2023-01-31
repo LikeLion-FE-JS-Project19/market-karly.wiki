@@ -27,7 +27,7 @@
 |8|9|10|11|12|13|14|
 |15|16|17|18|19|20|21|
 |22|23|24|25|26|27|28|
-|29|[30]()|[31]()|||
+|29|[30](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230130-Daily-Scrum)|[31](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230131-Daily-Scrum)|||
 
 #### 프로젝트 2주차 (2월 5일~2월 9일)
 |일|월|화|수|목|금|토|
