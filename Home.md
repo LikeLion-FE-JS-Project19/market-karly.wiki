@@ -32,8 +32,8 @@
 #### 프로젝트 2주차 (2월 5일~2월 9일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
-||||1|2|3|4|
-|5|6|7|8|9|10|11|
+||||[1](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230201-Daily-Scrum)|[2](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230202-Daily-Scrum)|[3](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230203-Daily-Scrum)|4|
+|5|[6](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230206-Daily-Scrum)|[7](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230207-Daily-Scrum)|[8](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230208-Daily-Scrum)|[9](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230209-Daily-Scrum)|10|11|
 |12|13|14|15|16|17|18|
 |19|20|21|22|23|24|25|
 |26|27|28|||||
