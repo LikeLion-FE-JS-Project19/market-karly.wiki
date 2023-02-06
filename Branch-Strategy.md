@@ -1,6 +1,6 @@
 # Branch Strategy
 
-> git-flow strategy
+> git-flow strategy를 사용합니다.
 
 ### 🌳 Branch List
 
