@@ -1,7 +1,5 @@
 # [👋 Home](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki)
 
-# 🗓️ Planning
-
 # 🎨 Agile Process
 
 <details> 
