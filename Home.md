@@ -20,7 +20,7 @@
 
 ## 데일리 스크럼
 
-#### 프로젝트 1주차 (1월 27일~2월 4일)
+#### 프로젝트 1주차 (1월 27일~2월 5일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 |1|2|3|4|5|6|7|
@@ -29,7 +29,7 @@
 |22|23|24|25|26|27|28|
 |29|[30](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230130-Daily-Scrum)|[31](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230131-Daily-Scrum)|||
 
-#### 프로젝트 2주차 (2월 5일~2월 9일)
+#### 프로젝트 2주차 (2월 6일~2월 9일)
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 ||||[1](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230201-Daily-Scrum)|[2](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230202-Daily-Scrum)|[3](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230203-Daily-Scrum)|4|
