@@ -22,7 +22,9 @@
 <details> 
 <summary>🌈 Weekly Scrum</summary>
 <ul>
-<li><a href="#"></a></li>
+<li><a href="https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230127-Kick-Off">Kick-Off</a></li>
+<li><a href="https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230131-Sprint1-Scrum">Sprint1</a></li>
+<li><a href="https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230205-Sprint2-Scrum">Sprint2</a></li>
 </ul>
 
 </details>
