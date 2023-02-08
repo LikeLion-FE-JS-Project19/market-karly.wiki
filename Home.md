@@ -41,6 +41,6 @@
 
 ## 주간 스프린트 회의
 
-|Sprint1|Sprint2|Sprint3|
-|---|---|---|
-|1월 27일 ~ 1월 31일|2월 1일 ~ 4일|2월 5일 ~ 8일|
+|Sprint0|Sprint1|Sprint2|Sprint3|
+|---|---|---|---|
+|[1월 27일](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230127-Sprint0-Scrum)|[1월 27일 ~ 1월 31일](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230131-Sprint1-Scrum)|[2월 1일 ~ 4일](https://github.com/LikeLion-FE-JS-Project19/market-karly/wiki/230205-Sprint2-Scrum)|2월 5일 ~ 8일|
